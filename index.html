@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Juego de Mono Brincando Barriles</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="layout">
+      <h1>🐒 Mono Brincando Barriles</h1>
+
+      <section class="hud" aria-label="Panel de juego">
+        <p>Puntaje: <span id="score">0</span></p>
+        <p>Récord: <span id="best">0</span></p>
+      </section>
+
+      <section id="game" class="game" aria-label="Juego del mono">
+        <div id="monkey" class="monkey" aria-hidden="true">🐒</div>
+        <div class="ground" aria-hidden="true"></div>
+        <p id="message" class="message">Presiona Espacio o clic para iniciar</p>
+      </section>
+
+      <section class="controls" aria-label="Controles">
+        <p>Controles: <strong>Espacio</strong>, <strong>Flecha Arriba</strong> o <strong>Clic</strong> para brincar.</p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

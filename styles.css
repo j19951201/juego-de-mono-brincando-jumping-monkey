@@ -1,0 +1,97 @@
+:root {
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  background: #f4f7ff;
+  color: #1f2937;
+}
+
+.layout {
+  width: min(92vw, 760px);
+}
+
+h1 {
+  margin: 0 0 0.75rem;
+  text-align: center;
+}
+
+.hud {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+.hud p {
+  margin: 0;
+}
+
+.game {
+  position: relative;
+  height: 260px;
+  border: 2px solid #1f2937;
+  border-radius: 14px;
+  background: linear-gradient(#dbeafe 0 65%, #bbf7d0 65% 100%);
+  overflow: hidden;
+}
+
+.ground {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 38px;
+  background: #65a30d;
+}
+
+.monkey {
+  position: absolute;
+  left: 58px;
+  bottom: 38px;
+  width: 46px;
+  height: 46px;
+  display: grid;
+  place-items: center;
+  font-size: 2rem;
+  z-index: 3;
+  user-select: none;
+}
+
+.barrel {
+  position: absolute;
+  bottom: 38px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 1.5rem;
+  z-index: 2;
+  user-select: none;
+}
+
+.message {
+  position: absolute;
+  inset: auto 0 20px;
+  margin: 0;
+  text-align: center;
+  font-weight: 700;
+  color: #111827;
+  z-index: 4;
+}
+
+.controls {
+  margin-top: 0.75rem;
+  text-align: center;
+}
